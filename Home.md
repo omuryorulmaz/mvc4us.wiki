@@ -119,6 +119,46 @@ RewriteRule ^ %{ENV:BASE}/index.php [L]
 https://github.com/erdemuncuoglu/mvc4us/blob/6965653a9fce4c0d3713bdd60ff1ece3cc012190/public/index.php
 
 
+# src
+## ArrayUtils
+
+Improved version of PHP built-in function array_merge_recursive().
+
+
+param array $array1
+
+param array $array2
+
+return array
+
+author Daniel <daniel (at) danielsmedegaardbuus (dot) dk>
+
+author Gabriel Sobrinho <gabriel (dot) sobrinho (at) gmail (dot) com>
+
+[link](https://www.php.net/manual/en/function.array-merge-recursive.php#92195)
+
+
+
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
 
 
 
